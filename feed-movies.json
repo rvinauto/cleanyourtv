@@ -2,14 +2,14 @@
  "version": 1,
  "wallpapers": [
   {
-   "id": "tmdb-tv-84773",
-   "url": "https://image.tmdb.org/t/p/original/i1phX1JpaqSnHBBGta6LBFYVCZq.jpg",
-   "caption": "指环王：力量之戒 (2022)"
-  },
-  {
    "id": "tmdb-tv-247718",
    "url": "https://image.tmdb.org/t/p/original/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
    "caption": "MobLand (2025)"
+  },
+  {
+   "id": "tmdb-tv-84773",
+   "url": "https://image.tmdb.org/t/p/original/i1phX1JpaqSnHBBGta6LBFYVCZq.jpg",
+   "caption": "指环王：力量之戒 (2022)"
   },
   {
    "id": "tmdb-movie-1300968",
@@ -25,11 +25,6 @@
    "id": "tmdb-movie-969681",
    "url": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
    "caption": "蜘蛛侠：崭新之日 (2026)"
-  },
-  {
-   "id": "tmdb-tv-153312",
-   "url": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-   "caption": "塔尔萨之王 (2022)"
   },
   {
    "id": "tmdb-movie-1003596",
@@ -52,14 +47,19 @@
    "caption": "街头霸王 (2026)"
   },
   {
-   "id": "tmdb-movie-1595124",
-   "url": "https://image.tmdb.org/t/p/original/27IITQqpqXAGRWeeNtRWoPW0Xxn.jpg",
-   "caption": "童话继姐妹 (2026)"
-  },
-  {
    "id": "tmdb-movie-1765072",
    "url": "https://image.tmdb.org/t/p/original/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
    "caption": "一切如你所见 (2026)"
+  },
+  {
+   "id": "tmdb-movie-1595124",
+   "url": "https://image.tmdb.org/t/p/original/5zkLvvPk1Mb4Yf0JzHW6KDZZ41u.jpg",
+   "caption": "童话继姐妹 (2026)"
+  },
+  {
+   "id": "tmdb-tv-103540",
+   "url": "https://image.tmdb.org/t/p/original/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+   "caption": "Percy Jackson and the Olympians (2023)"
   }
  ]
 }

@@ -2,6 +2,11 @@
  "version": 1,
  "wallpapers": [
   {
+   "id": "20261128-27538875a4ae4de2bfbd90d6df4e3085",
+   "url": "https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg",
+   "caption": "掠过海面 — 俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)"
+  },
+  {
    "id": "20261127-d50dad4dd134b0637281d0dd1d196123",
    "url": "https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg",
    "caption": "跨越时光的桥梁 — 捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)"
@@ -70,11 +75,6 @@
    "id": "20261114-ec68aadb483bc1046ea041d7af239397",
    "url": "https://cn.bing.com/th?id=OHR.FirstFrost_ZH-CN2219029557_UHD.jpg",
    "caption": "霜染枝叶 — 覆霜的红叶杜鹃 (© avoferten/Shutterstock)"
-  },
-  {
-   "id": "20261113-1856b2d356971c95d3f11a4500ccb30d",
-   "url": "https://cn.bing.com/th?id=OHR.BlueHK_ZH-CN1382345392_UHD.jpg",
-   "caption": "唯有向上发展 — 中国香港维多利亚港 (© Juan Romero/Cavan Images)"
   }
  ]
 }
