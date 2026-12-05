@@ -7,14 +7,14 @@
    "caption": "指环王：力量之戒 (2022)"
   },
   {
-   "id": "tmdb-movie-1300968",
-   "url": "https://image.tmdb.org/t/p/original/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
-   "caption": "饥饿游戏：收获日出 (2026)"
-  },
-  {
    "id": "tmdb-movie-1003596",
    "url": "https://image.tmdb.org/t/p/original/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
    "caption": "复仇者联盟5 (2026)"
+  },
+  {
+   "id": "tmdb-movie-1300968",
+   "url": "https://image.tmdb.org/t/p/original/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
+   "caption": "饥饿游戏：收获日出 (2026)"
   },
   {
    "id": "tmdb-movie-969681",
@@ -22,19 +22,14 @@
    "caption": "蜘蛛侠：崭新之日 (2026)"
   },
   {
-   "id": "tmdb-movie-1153576",
-   "url": "https://image.tmdb.org/t/p/original/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
-   "caption": "街头霸王 (2026)"
-  },
-  {
-   "id": "tmdb-tv-37854",
-   "url": "https://image.tmdb.org/t/p/original/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
-   "caption": "航海王 (1999)"
-  },
-  {
    "id": "tmdb-tv-153312",
    "url": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
    "caption": "塔尔萨之王 (2022)"
+  },
+  {
+   "id": "tmdb-movie-1153576",
+   "url": "https://image.tmdb.org/t/p/original/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+   "caption": "街头霸王 (2026)"
   },
   {
    "id": "tmdb-movie-1368337",
@@ -42,14 +37,14 @@
    "caption": "奥德赛 (2026)"
   },
   {
+   "id": "tmdb-movie-1137888",
+   "url": "https://image.tmdb.org/t/p/original/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
+   "caption": "丢失的圣诞礼物 (2026)"
+  },
+  {
    "id": "tmdb-movie-1255833",
    "url": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
    "caption": "鲸口脱险 (2026)"
-  },
-  {
-   "id": "tmdb-tv-171802",
-   "url": "https://image.tmdb.org/t/p/original/uOlIq21Rx0Sl7y39b1znTfQYGb7.jpg",
-   "caption": "Blade Runner 2099 (2026)"
   },
   {
    "id": "tmdb-movie-1400940",
@@ -57,9 +52,14 @@
    "caption": "泥面人 (2026)"
   },
   {
-   "id": "tmdb-movie-1137888",
-   "url": "https://image.tmdb.org/t/p/original/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
-   "caption": "丢失的圣诞礼物 (2026)"
+   "id": "tmdb-tv-171802",
+   "url": "https://image.tmdb.org/t/p/original/uOlIq21Rx0Sl7y39b1znTfQYGb7.jpg",
+   "caption": "Blade Runner 2099 (2026)"
+  },
+  {
+   "id": "tmdb-movie-1765072",
+   "url": "https://image.tmdb.org/t/p/original/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
+   "caption": "一切如你所见 (2026)"
   }
  ]
 }
