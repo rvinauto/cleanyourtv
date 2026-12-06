@@ -2,6 +2,11 @@
  "version": 1,
  "wallpapers": [
   {
+   "id": "20261205-40fdc93d4c7b79727196ffd801781431",
+   "url": "https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg",
+   "caption": "童话般的全景 — 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)"
+  },
+  {
    "id": "20261204-614e9b182e33162740f09e8dd7b84233",
    "url": "https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg",
    "caption": "水岸边的生命 — 鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)"
@@ -70,11 +75,6 @@
    "id": "20261121-e76c9c230746d4523a18ea94ad7b6872",
    "url": "https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_UHD.jpg",
    "caption": "海浪间的庇护所 — 西班牙坎塔布里亚自治区的圣胡斯塔隐修院与小教堂 (© Tramont_ana/Getty Images)"
-  },
-  {
-   "id": "20261120-0dbe86a1eee8d9db8080a64b54dec647",
-   "url": "https://cn.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_UHD.jpg",
-   "caption": "陶瓦屋顶下的梦 — 法国普罗旺斯-阿尔卑斯-蔚蓝海岸大区尼斯 (© Siripong Kaewla-iad/Getty Images)"
   }
  ]
 }
