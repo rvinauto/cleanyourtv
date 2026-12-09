@@ -7,14 +7,14 @@
    "caption": "指环王：力量之戒 (2022)"
   },
   {
+   "id": "tmdb-movie-1003596",
+   "url": "https://image.tmdb.org/t/p/original/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+   "caption": "复仇者联盟5 (2026)"
+  },
+  {
    "id": "tmdb-movie-1368337",
    "url": "https://image.tmdb.org/t/p/original/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
    "caption": "奥德赛 (2026)"
-  },
-  {
-   "id": "tmdb-movie-1003596",
-   "url": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-   "caption": "复仇者联盟5 (2026)"
   },
   {
    "id": "tmdb-movie-969681",
@@ -22,13 +22,8 @@
    "caption": "蜘蛛侠：崭新之日 (2026)"
   },
   {
-   "id": "tmdb-tv-153312",
-   "url": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-   "caption": "塔尔萨之王 (2022)"
-  },
-  {
    "id": "tmdb-movie-1400940",
-   "url": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+   "url": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
    "caption": "泥面人 (2026)"
   },
   {
@@ -42,9 +37,19 @@
    "caption": "丢失的圣诞礼物 (2026)"
   },
   {
+   "id": "tmdb-tv-124364",
+   "url": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+   "caption": "梦魇绝镇 (2022)"
+  },
+  {
    "id": "tmdb-movie-1402181",
    "url": "https://image.tmdb.org/t/p/original/zYiUafcGC7JqK01GYbkimBYNaUR.jpg",
    "caption": "案发现场 (2026)"
+  },
+  {
+   "id": "tmdb-tv-107113",
+   "url": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+   "caption": "大楼里只有谋杀 (2021)"
   },
   {
    "id": "tmdb-movie-1255833",
@@ -55,11 +60,6 @@
    "id": "tmdb-movie-1170608",
    "url": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
    "caption": "沙丘3 (2026)"
-  },
-  {
-   "id": "tmdb-movie-1765072",
-   "url": "https://image.tmdb.org/t/p/original/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
-   "caption": "一切如你所见 (2026)"
   }
  ]
 }

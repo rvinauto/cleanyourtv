@@ -2,6 +2,11 @@
  "version": 1,
  "wallpapers": [
   {
+   "id": "20261208-0d71309eac35779c1c300d6a75eb2654",
+   "url": "https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg",
+   "caption": "历史的金色光芒 — 阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)"
+  },
+  {
    "id": "20261207-8722a766dc3c39714b053fc13cc04f04",
    "url": "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg",
    "caption": "北极光之舞 — 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)"
@@ -70,11 +75,6 @@
    "id": "20261124-483a06801d54c4b982d4c43658e5b196",
    "url": "https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_UHD.jpg",
    "caption": "美国西南部的一场雪 — 日落观景点，布莱斯峡谷国家公园，犹他州 (© Colin D. Young/Alamy)"
-  },
-  {
-   "id": "20261123-3c81f16c7e68c454d57c4a850ff617e9",
-   "url": "https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_UHD.jpg",
-   "caption": "秋日的保护色 — 红松鼠，凯恩戈姆斯国家公园，苏格兰高地 (© Scotland: The Big Picture/Minden Pictures)"
   }
  ]
 }
