@@ -13,8 +13,13 @@
   },
   {
    "id": "tmdb-movie-1368337",
-   "url": "https://image.tmdb.org/t/p/original/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+   "url": "https://image.tmdb.org/t/p/original/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
    "caption": "奥德赛 (2026)"
+  },
+  {
+   "id": "tmdb-movie-1400940",
+   "url": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+   "caption": "泥面人 (2026)"
   },
   {
    "id": "tmdb-movie-969681",
@@ -22,14 +27,9 @@
    "caption": "蜘蛛侠：崭新之日 (2026)"
   },
   {
-   "id": "tmdb-movie-1400940",
-   "url": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-   "caption": "泥面人 (2026)"
-  },
-  {
-   "id": "tmdb-movie-1300968",
-   "url": "https://image.tmdb.org/t/p/original/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
-   "caption": "饥饿游戏：收获日出 (2026)"
+   "id": "tmdb-movie-1402181",
+   "url": "https://image.tmdb.org/t/p/original/zYiUafcGC7JqK01GYbkimBYNaUR.jpg",
+   "caption": "案发现场 (2026)"
   },
   {
    "id": "tmdb-movie-1137888",
@@ -37,29 +37,29 @@
    "caption": "丢失的圣诞礼物 (2026)"
   },
   {
-   "id": "tmdb-tv-124364",
-   "url": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-   "caption": "梦魇绝镇 (2022)"
-  },
-  {
-   "id": "tmdb-movie-1402181",
-   "url": "https://image.tmdb.org/t/p/original/zYiUafcGC7JqK01GYbkimBYNaUR.jpg",
-   "caption": "案发现场 (2026)"
-  },
-  {
    "id": "tmdb-tv-107113",
    "url": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
    "caption": "大楼里只有谋杀 (2021)"
   },
   {
-   "id": "tmdb-movie-1255833",
-   "url": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-   "caption": "鲸口脱险 (2026)"
+   "id": "tmdb-movie-1437511",
+   "url": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+   "caption": "如何干一票大的 (2026)"
   },
   {
    "id": "tmdb-movie-1170608",
    "url": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
    "caption": "沙丘3 (2026)"
+  },
+  {
+   "id": "tmdb-movie-791523",
+   "url": "https://image.tmdb.org/t/p/original/kTkAxeGZeAPfjMxtb9LOWs6PHfx.jpg",
+   "caption": "荒野丛林 (2026)"
+  },
+  {
+   "id": "tmdb-movie-1255833",
+   "url": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+   "caption": "鲸口脱险 (2026)"
   }
  ]
 }
