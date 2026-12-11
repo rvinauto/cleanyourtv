@@ -2,13 +2,8 @@
  "version": 1,
  "wallpapers": [
   {
-   "id": "tmdb-tv-84773",
-   "url": "https://image.tmdb.org/t/p/original/i1phX1JpaqSnHBBGta6LBFYVCZq.jpg",
-   "caption": "指环王：力量之戒 (2022)"
-  },
-  {
    "id": "tmdb-movie-1003596",
-   "url": "https://image.tmdb.org/t/p/original/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+   "url": "https://image.tmdb.org/t/p/original/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
    "caption": "复仇者联盟5 (2026)"
   },
   {
@@ -18,18 +13,28 @@
   },
   {
    "id": "tmdb-movie-1400940",
-   "url": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+   "url": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
    "caption": "泥面人 (2026)"
   },
   {
    "id": "tmdb-movie-969681",
-   "url": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+   "url": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
    "caption": "蜘蛛侠：崭新之日 (2026)"
+  },
+  {
+   "id": "tmdb-tv-153312",
+   "url": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+   "caption": "塔尔萨之王 (2022)"
   },
   {
    "id": "tmdb-movie-1402181",
    "url": "https://image.tmdb.org/t/p/original/zYiUafcGC7JqK01GYbkimBYNaUR.jpg",
    "caption": "案发现场 (2026)"
+  },
+  {
+   "id": "tmdb-movie-1170608",
+   "url": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+   "caption": "沙丘3 (2026)"
   },
   {
    "id": "tmdb-movie-1137888",
@@ -47,19 +52,14 @@
    "caption": "如何干一票大的 (2026)"
   },
   {
-   "id": "tmdb-movie-1170608",
-   "url": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-   "caption": "沙丘3 (2026)"
-  },
-  {
    "id": "tmdb-movie-791523",
    "url": "https://image.tmdb.org/t/p/original/kTkAxeGZeAPfjMxtb9LOWs6PHfx.jpg",
    "caption": "荒野丛林 (2026)"
   },
   {
-   "id": "tmdb-movie-1255833",
-   "url": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-   "caption": "鲸口脱险 (2026)"
+   "id": "tmdb-movie-1765072",
+   "url": "https://image.tmdb.org/t/p/original/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
+   "caption": "一切如你所见 (2026)"
   }
  ]
 }
