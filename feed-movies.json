@@ -17,19 +17,24 @@
    "caption": "泥面人 (2026)"
   },
   {
-   "id": "tmdb-movie-969681",
-   "url": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-   "caption": "蜘蛛侠：崭新之日 (2026)"
-  },
-  {
    "id": "tmdb-tv-153312",
    "url": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
    "caption": "塔尔萨之王 (2022)"
   },
   {
-   "id": "tmdb-movie-1402181",
-   "url": "https://image.tmdb.org/t/p/original/zYiUafcGC7JqK01GYbkimBYNaUR.jpg",
-   "caption": "案发现场 (2026)"
+   "id": "tmdb-movie-969681",
+   "url": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+   "caption": "蜘蛛侠：崭新之日 (2026)"
+  },
+  {
+   "id": "tmdb-movie-1300968",
+   "url": "https://image.tmdb.org/t/p/original/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
+   "caption": "饥饿游戏：收获日出 (2026)"
+  },
+  {
+   "id": "tmdb-tv-124364",
+   "url": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+   "caption": "梦魇绝镇 (2022)"
   },
   {
    "id": "tmdb-movie-1170608",
@@ -37,9 +42,9 @@
    "caption": "沙丘3 (2026)"
   },
   {
-   "id": "tmdb-movie-1137888",
-   "url": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-   "caption": "丢失的圣诞礼物 (2026)"
+   "id": "tmdb-tv-84773",
+   "url": "https://image.tmdb.org/t/p/original/i1phX1JpaqSnHBBGta6LBFYVCZq.jpg",
+   "caption": "指环王：力量之戒 (2022)"
   },
   {
    "id": "tmdb-tv-107113",
@@ -47,19 +52,14 @@
    "caption": "大楼里只有谋杀 (2021)"
   },
   {
+   "id": "tmdb-movie-1137888",
+   "url": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+   "caption": "丢失的圣诞礼物 (2026)"
+  },
+  {
    "id": "tmdb-movie-1437511",
    "url": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
    "caption": "如何干一票大的 (2026)"
-  },
-  {
-   "id": "tmdb-movie-791523",
-   "url": "https://image.tmdb.org/t/p/original/kTkAxeGZeAPfjMxtb9LOWs6PHfx.jpg",
-   "caption": "荒野丛林 (2026)"
-  },
-  {
-   "id": "tmdb-movie-1765072",
-   "url": "https://image.tmdb.org/t/p/original/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
-   "caption": "一切如你所见 (2026)"
   }
  ]
 }

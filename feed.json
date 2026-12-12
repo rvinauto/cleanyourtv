@@ -2,6 +2,11 @@
  "version": 1,
  "wallpapers": [
   {
+   "id": "20261211-37975657c8ab1d148be00a3f8c430775",
+   "url": "https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg",
+   "caption": "礼赞节日宠儿 — 一品红植株 (© egiadone/Getty Images)"
+  },
+  {
    "id": "20261210-1222fbddaefa8365f7572e02c5182a4d",
    "url": "https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg",
    "caption": "礼赞大自然的巨人 — 喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)"
@@ -58,7 +63,7 @@
   },
   {
    "id": "20261129-b27493de91b9e03cf8c5c27992f286ea",
-   "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg",
+   "url": "https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg",
    "caption": "滑移中的斯凯岛 — 奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)"
   },
   {
@@ -70,11 +75,6 @@
    "id": "20261127-d50dad4dd134b0637281d0dd1d196123",
    "url": "https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg",
    "caption": "跨越时光的桥梁 — 捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)"
-  },
-  {
-   "id": "20261126-6fa234c05d72766abc5a1f3a831e2c58",
-   "url": "https://cn.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_UHD.jpg",
-   "caption": "灰金交织的峡谷 — 夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州，美国 (© Jeff Foott/Minden)"
   }
  ]
 }
