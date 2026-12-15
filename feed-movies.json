@@ -3,13 +3,13 @@
  "wallpapers": [
   {
    "id": "tmdb-movie-1003596",
-   "url": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "url": "https://image.tmdb.org/t/p/original/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
    "caption": "复仇者联盟5 (2026)"
   },
   {
-   "id": "tmdb-tv-330613",
-   "url": "https://image.tmdb.org/t/p/original/VgW1XPEFiwEZgYuR2Wl204DxGL.jpg",
-   "caption": "午夜规则 (2026)"
+   "id": "tmdb-movie-1170608",
+   "url": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+   "caption": "沙丘3 (2026)"
   },
   {
    "id": "tmdb-movie-1400940",
@@ -22,13 +22,8 @@
    "caption": "塔尔萨之王 (2022)"
   },
   {
-   "id": "tmdb-movie-1368337",
-   "url": "https://image.tmdb.org/t/p/original/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
-   "caption": "奥德赛 (2026)"
-  },
-  {
    "id": "tmdb-movie-969681",
-   "url": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+   "url": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
    "caption": "蜘蛛侠：崭新之日 (2026)"
   },
   {
@@ -37,9 +32,9 @@
    "caption": "超级倒霉日 (2026)"
   },
   {
-   "id": "tmdb-tv-124364",
-   "url": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-   "caption": "梦魇绝镇 (2022)"
+   "id": "tmdb-movie-1368337",
+   "url": "https://image.tmdb.org/t/p/original/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+   "caption": "奥德赛 (2026)"
   },
   {
    "id": "tmdb-tv-107113",
@@ -47,9 +42,9 @@
    "caption": "大楼里只有谋杀 (2021)"
   },
   {
-   "id": "tmdb-movie-1170608",
-   "url": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-   "caption": "沙丘3 (2026)"
+   "id": "tmdb-movie-1623160",
+   "url": "https://image.tmdb.org/t/p/original/9qAQeiTQo8EwG7kVEZEtzThUKw9.jpg",
+   "caption": "以他人之名 (2026)"
   },
   {
    "id": "tmdb-movie-1437511",
@@ -60,6 +55,11 @@
    "id": "tmdb-movie-791523",
    "url": "https://image.tmdb.org/t/p/original/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
    "caption": "荒野丛林 (2026)"
+  },
+  {
+   "id": "tmdb-tv-259909",
+   "url": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+   "caption": "嗜血法医：杀魔复生 (2025)"
   }
  ]
 }
