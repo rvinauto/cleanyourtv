@@ -18,8 +18,13 @@
   },
   {
    "id": "tmdb-movie-969681",
-   "url": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+   "url": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
    "caption": "蜘蛛侠：崭新之日 (2026)"
+  },
+  {
+   "id": "tmdb-tv-107113",
+   "url": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+   "caption": "大楼里只有谋杀 (2021)"
   },
   {
    "id": "tmdb-tv-153312",
@@ -28,18 +33,13 @@
   },
   {
    "id": "tmdb-movie-1515392",
-   "url": "https://image.tmdb.org/t/p/original/y88McjeVUJkAMOX2LuWPyFtyhQg.jpg",
+   "url": "https://image.tmdb.org/t/p/original/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
    "caption": "超级倒霉日 (2026)"
   },
   {
-   "id": "tmdb-movie-1400940",
-   "url": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-   "caption": "泥面人 (2026)"
-  },
-  {
-   "id": "tmdb-tv-107113",
-   "url": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-   "caption": "大楼里只有谋杀 (2021)"
+   "id": "tmdb-movie-1623160",
+   "url": "https://image.tmdb.org/t/p/original/9qAQeiTQo8EwG7kVEZEtzThUKw9.jpg",
+   "caption": "以他之名 (2026)"
   },
   {
    "id": "tmdb-tv-124364",
@@ -47,9 +47,9 @@
    "caption": "梦魇绝镇 (2022)"
   },
   {
-   "id": "tmdb-movie-1623160",
-   "url": "https://image.tmdb.org/t/p/original/9qAQeiTQo8EwG7kVEZEtzThUKw9.jpg",
-   "caption": "以他人之名 (2026)"
+   "id": "tmdb-movie-1400940",
+   "url": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+   "caption": "泥面人 (2026)"
   },
   {
    "id": "tmdb-movie-1368337",
@@ -57,9 +57,9 @@
    "caption": "奥德赛 (2026)"
   },
   {
-   "id": "tmdb-movie-791523",
-   "url": "https://image.tmdb.org/t/p/original/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-   "caption": "荒野丛林 (2026)"
+   "id": "tmdb-tv-259909",
+   "url": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+   "caption": "嗜血法医：杀魔复生 (2025)"
   }
  ]
 }
