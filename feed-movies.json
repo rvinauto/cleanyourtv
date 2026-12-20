@@ -34,7 +34,7 @@
   {
    "id": "tmdb-movie-1623160",
    "url": "https://image.tmdb.org/t/p/original/9qAQeiTQo8EwG7kVEZEtzThUKw9.jpg",
-   "caption": "以他之名 (2026)"
+   "caption": "以他人之名 (2026)"
   },
   {
    "id": "tmdb-tv-124364",
@@ -42,14 +42,14 @@
    "caption": "梦魇绝镇 (2022)"
   },
   {
-   "id": "tmdb-movie-1515392",
-   "url": "https://image.tmdb.org/t/p/original/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
-   "caption": "超级倒霉日 (2026)"
-  },
-  {
    "id": "tmdb-movie-1368337",
    "url": "https://image.tmdb.org/t/p/original/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
    "caption": "奥德赛 (2026)"
+  },
+  {
+   "id": "tmdb-movie-940009",
+   "url": "https://image.tmdb.org/t/p/original/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
+   "caption": "雷·古恩：黑暗星城 (2026)"
   },
   {
    "id": "tmdb-movie-1400940",
@@ -57,9 +57,9 @@
    "caption": "泥面人 (2026)"
   },
   {
-   "id": "tmdb-tv-220542",
-   "url": "https://image.tmdb.org/t/p/original/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
-   "caption": "药屋少女的呢喃 (2023)"
+   "id": "tmdb-tv-259909",
+   "url": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+   "caption": "嗜血法医：杀魔复生 (2025)"
   }
  ]
 }
