@@ -17,11 +17,6 @@
    "caption": "沙丘3 (2026)"
   },
   {
-   "id": "tmdb-tv-456",
-   "url": "https://image.tmdb.org/t/p/original/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
-   "caption": "辛普森一家 (1989)"
-  },
-  {
    "id": "tmdb-movie-969681",
    "url": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
    "caption": "蜘蛛侠：崭新之日 (2026)"
@@ -37,19 +32,24 @@
    "caption": "以他人之名 (2026)"
   },
   {
-   "id": "tmdb-tv-124364",
-   "url": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-   "caption": "梦魇绝镇 (2022)"
-  },
-  {
-   "id": "tmdb-movie-1368337",
-   "url": "https://image.tmdb.org/t/p/original/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
-   "caption": "奥德赛 (2026)"
-  },
-  {
    "id": "tmdb-movie-940009",
    "url": "https://image.tmdb.org/t/p/original/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
    "caption": "雷·古恩：黑暗星城 (2026)"
+  },
+  {
+   "id": "tmdb-movie-1368337",
+   "url": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+   "caption": "奥德赛 (2026)"
+  },
+  {
+   "id": "tmdb-tv-259909",
+   "url": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+   "caption": "嗜血法医：杀魔复生 (2025)"
+  },
+  {
+   "id": "tmdb-tv-220542",
+   "url": "https://image.tmdb.org/t/p/original/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+   "caption": "药屋少女的呢喃 (2023)"
   },
   {
    "id": "tmdb-movie-1400940",
@@ -57,9 +57,9 @@
    "caption": "泥面人 (2026)"
   },
   {
-   "id": "tmdb-tv-259909",
-   "url": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-   "caption": "嗜血法医：杀魔复生 (2025)"
+   "id": "tmdb-movie-656908",
+   "url": "https://image.tmdb.org/t/p/original/38tpY7awJvWRyVzmNezmFXbsKZY.jpg",
+   "caption": "罗摩衍那：传奇崛起 (2026)"
   }
  ]
 }

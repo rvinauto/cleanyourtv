@@ -2,6 +2,11 @@
  "version": 1,
  "wallpapers": [
   {
+   "id": "20261220-17c91d23d0025ec3fce90bd87ed71652",
+   "url": "https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg",
+   "caption": "班夫的美景 — 梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)"
+  },
+  {
    "id": "20261219-dd12eb113fc1bffe604811614e7bb867",
    "url": "https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg",
    "caption": "温暖极夜 — 哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)"
@@ -70,11 +75,6 @@
    "id": "20261206-01575789d81108c903329822ab745f13",
    "url": "https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg",
    "caption": "冬日的静谧雪境 — 喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)"
-  },
-  {
-   "id": "20261205-40fdc93d4c7b79727196ffd801781431",
-   "url": "https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg",
-   "caption": "童话般的全景 — 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)"
   }
  ]
 }
