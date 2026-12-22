@@ -3,7 +3,7 @@
  "wallpapers": [
   {
    "id": "tmdb-movie-1003596",
-   "url": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "url": "https://image.tmdb.org/t/p/original/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
    "caption": "复仇者联盟5 (2026)"
   },
   {
@@ -15,6 +15,11 @@
    "id": "tmdb-movie-1170608",
    "url": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
    "caption": "沙丘3 (2026)"
+  },
+  {
+   "id": "tmdb-tv-456",
+   "url": "https://image.tmdb.org/t/p/original/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+   "caption": "辛普森一家 (1989)"
   },
   {
    "id": "tmdb-movie-969681",
@@ -37,6 +42,11 @@
    "caption": "雷·古恩：黑暗星城 (2026)"
   },
   {
+   "id": "tmdb-tv-124364",
+   "url": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+   "caption": "梦魇绝镇 (2022)"
+  },
+  {
    "id": "tmdb-movie-1368337",
    "url": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
    "caption": "奥德赛 (2026)"
@@ -50,16 +60,6 @@
    "id": "tmdb-tv-220542",
    "url": "https://image.tmdb.org/t/p/original/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
    "caption": "药屋少女的呢喃 (2023)"
-  },
-  {
-   "id": "tmdb-movie-1400940",
-   "url": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-   "caption": "泥面人 (2026)"
-  },
-  {
-   "id": "tmdb-movie-656908",
-   "url": "https://image.tmdb.org/t/p/original/38tpY7awJvWRyVzmNezmFXbsKZY.jpg",
-   "caption": "罗摩衍那：传奇崛起 (2026)"
   }
  ]
 }

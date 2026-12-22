@@ -2,19 +2,19 @@
  "version": 1,
  "wallpapers": [
   {
-   "id": "20261220-17c91d23d0025ec3fce90bd87ed71652",
-   "url": "https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg",
-   "caption": "班夫的美景 — 梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)"
+   "id": "20261221-4eee9ee68676cb574e3896d17a9a52a3",
+   "url": "https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg",
+   "caption": "最长之夜的金色光芒 — 七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)"
   },
   {
    "id": "tmdb-movie-1003596",
-   "url": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "url": "https://image.tmdb.org/t/p/original/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
    "caption": "复仇者联盟5 (2026)"
   },
   {
-   "id": "20261219-dd12eb113fc1bffe604811614e7bb867",
-   "url": "https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg",
-   "caption": "温暖极夜 — 哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)"
+   "id": "20261220-17c91d23d0025ec3fce90bd87ed71652",
+   "url": "https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg",
+   "caption": "班夫的美景 — 梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)"
   },
   {
    "id": "tmdb-tv-337372",
@@ -22,14 +22,24 @@
    "caption": "埃什夫·泰克 (2026)"
   },
   {
-   "id": "20261218-0b115d5cf7af13a724ac7610c7f15c9d",
-   "url": "https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg",
-   "caption": "黑白相映的冬天 — 两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)"
+   "id": "20261219-dd12eb113fc1bffe604811614e7bb867",
+   "url": "https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg",
+   "caption": "温暖极夜 — 哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)"
   },
   {
    "id": "tmdb-movie-1170608",
    "url": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
    "caption": "沙丘3 (2026)"
+  },
+  {
+   "id": "20261218-0b115d5cf7af13a724ac7610c7f15c9d",
+   "url": "https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg",
+   "caption": "黑白相映的冬天 — 两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)"
+  },
+  {
+   "id": "tmdb-tv-456",
+   "url": "https://image.tmdb.org/t/p/original/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+   "caption": "辛普森一家 (1989)"
   },
   {
    "id": "20261217-7b485e5e58425416e8b9985a9eebc0e4",
@@ -77,9 +87,9 @@
    "caption": "观鸟爱好者，集合！ — 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)"
   },
   {
-   "id": "tmdb-movie-1368337",
-   "url": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
-   "caption": "奥德赛 (2026)"
+   "id": "tmdb-tv-124364",
+   "url": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+   "caption": "梦魇绝镇 (2022)"
   },
   {
    "id": "20261212-c611e2b4777b1b5fe9907eff82a1b09a",
@@ -87,9 +97,9 @@
    "caption": "身形虽小，强健坚韧 — 夕阳下的冰岛马 (© Jude Limage/Getty Images)"
   },
   {
-   "id": "tmdb-tv-259909",
-   "url": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-   "caption": "嗜血法医：杀魔复生 (2025)"
+   "id": "tmdb-movie-1368337",
+   "url": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+   "caption": "奥德赛 (2026)"
   },
   {
    "id": "20261211-37975657c8ab1d148be00a3f8c430775",
@@ -97,9 +107,9 @@
    "caption": "礼赞节日宠儿 — 一品红植株 (© egiadone/Getty Images)"
   },
   {
-   "id": "tmdb-tv-220542",
-   "url": "https://image.tmdb.org/t/p/original/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
-   "caption": "药屋少女的呢喃 (2023)"
+   "id": "tmdb-tv-259909",
+   "url": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+   "caption": "嗜血法医：杀魔复生 (2025)"
   },
   {
    "id": "20261210-1222fbddaefa8365f7572e02c5182a4d",
@@ -107,19 +117,14 @@
    "caption": "礼赞大自然的巨人 — 喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)"
   },
   {
-   "id": "tmdb-movie-1400940",
-   "url": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-   "caption": "泥面人 (2026)"
+   "id": "tmdb-tv-220542",
+   "url": "https://image.tmdb.org/t/p/original/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+   "caption": "药屋少女的呢喃 (2023)"
   },
   {
    "id": "20261209-4ab7525d0dcad0e78f547600e084f5d6",
    "url": "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg",
    "caption": "荒野的呼吸 — 黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)"
-  },
-  {
-   "id": "tmdb-movie-656908",
-   "url": "https://image.tmdb.org/t/p/original/38tpY7awJvWRyVzmNezmFXbsKZY.jpg",
-   "caption": "罗摩衍那：传奇崛起 (2026)"
   },
   {
    "id": "20261208-0d71309eac35779c1c300d6a75eb2654",
@@ -130,11 +135,6 @@
    "id": "20261207-8722a766dc3c39714b053fc13cc04f04",
    "url": "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg",
    "caption": "北极光之舞 — 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)"
-  },
-  {
-   "id": "20261206-01575789d81108c903329822ab745f13",
-   "url": "https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg",
-   "caption": "冬日的静谧雪境 — 喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)"
   }
  ]
 }
