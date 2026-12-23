@@ -2,6 +2,11 @@
  "version": 1,
  "wallpapers": [
   {
+   "id": "20261222-002d168a2611083d37a3834c29ec3641",
+   "url": "https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg",
+   "caption": "披上璀璨灯饰 — 穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)"
+  },
+  {
    "id": "20261221-4eee9ee68676cb574e3896d17a9a52a3",
    "url": "https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg",
    "caption": "最长之夜的金色光芒 — 七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)"
@@ -70,11 +75,6 @@
    "id": "20261208-0d71309eac35779c1c300d6a75eb2654",
    "url": "https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg",
    "caption": "历史的金色光芒 — 阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)"
-  },
-  {
-   "id": "20261207-8722a766dc3c39714b053fc13cc04f04",
-   "url": "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg",
-   "caption": "北极光之舞 — 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)"
   }
  ]
 }
