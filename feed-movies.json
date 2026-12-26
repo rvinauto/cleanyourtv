@@ -12,6 +12,11 @@
    "caption": "复仇者联盟5 (2026)"
   },
   {
+   "id": "tmdb-tv-224377",
+   "url": "https://image.tmdb.org/t/p/original/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+   "caption": "哈利·波特 (2026)"
+  },
+  {
    "id": "tmdb-movie-1170608",
    "url": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
    "caption": "沙丘3 (2026)"
@@ -22,24 +27,14 @@
    "caption": "蜘蛛侠：崭新之日 (2026)"
   },
   {
-   "id": "tmdb-movie-940009",
-   "url": "https://image.tmdb.org/t/p/original/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
-   "caption": "雷·古恩：黑暗星城 (2026)"
-  },
-  {
-   "id": "tmdb-tv-153312",
-   "url": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-   "caption": "塔尔萨之王 (2022)"
-  },
-  {
    "id": "tmdb-movie-1457866",
    "url": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
    "caption": "克里夫·布斯的惊险再冒险 (2026)"
   },
   {
-   "id": "tmdb-movie-1368337",
-   "url": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
-   "caption": "奥德赛 (2026)"
+   "id": "tmdb-movie-940009",
+   "url": "https://image.tmdb.org/t/p/original/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
+   "caption": "雷·古恩：黑暗星城 (2026)"
   },
   {
    "id": "tmdb-movie-1145110",
@@ -47,19 +42,24 @@
    "caption": "国王 (2026)"
   },
   {
-   "id": "tmdb-tv-259909",
-   "url": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-   "caption": "嗜血法医：杀魔复生 (2025)"
+   "id": "tmdb-tv-153312",
+   "url": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+   "caption": "塔尔萨之王 (2022)"
   },
   {
-   "id": "tmdb-tv-220542",
-   "url": "https://image.tmdb.org/t/p/original/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
-   "caption": "药屋少女的呢喃 (2023)"
+   "id": "tmdb-tv-124364",
+   "url": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+   "caption": "梦魇绝镇 (2022)"
   },
   {
-   "id": "tmdb-movie-1260649",
-   "url": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-   "caption": "勇敢者游戏3：失控世界 (2026)"
+   "id": "tmdb-movie-1623160",
+   "url": "https://image.tmdb.org/t/p/original/9qAQeiTQo8EwG7kVEZEtzThUKw9.jpg",
+   "caption": "En nombre de otro (2026)"
+  },
+  {
+   "id": "tmdb-movie-1368337",
+   "url": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+   "caption": "奥德赛 (2026)"
   }
  ]
 }
