@@ -8,7 +8,7 @@
   },
   {
    "id": "tmdb-movie-1003596",
-   "url": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "url": "https://image.tmdb.org/t/p/original/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
    "caption": "复仇者联盟5 (2026)"
   },
   {
@@ -32,11 +32,6 @@
    "caption": "克里夫·布斯的惊险再冒险 (2026)"
   },
   {
-   "id": "tmdb-movie-940009",
-   "url": "https://image.tmdb.org/t/p/original/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
-   "caption": "雷·古恩：黑暗星城 (2026)"
-  },
-  {
    "id": "tmdb-movie-1145110",
    "url": "https://image.tmdb.org/t/p/original/fpuW1P1myNIM4uRfyfgS8JEfLbi.jpg",
    "caption": "国王 (2026)"
@@ -52,14 +47,19 @@
    "caption": "梦魇绝镇 (2022)"
   },
   {
-   "id": "tmdb-movie-1623160",
-   "url": "https://image.tmdb.org/t/p/original/9qAQeiTQo8EwG7kVEZEtzThUKw9.jpg",
-   "caption": "En nombre de otro (2026)"
+   "id": "tmdb-movie-940009",
+   "url": "https://image.tmdb.org/t/p/original/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+   "caption": "雷·古恩：黑暗星城 (2026)"
   },
   {
    "id": "tmdb-movie-1368337",
    "url": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
    "caption": "奥德赛 (2026)"
+  },
+  {
+   "id": "tmdb-movie-1562642",
+   "url": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+   "caption": "鬼影战士 (2026)"
   }
  ]
 }
