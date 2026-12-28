@@ -8,7 +8,7 @@
   },
   {
    "id": "tmdb-movie-1003596",
-   "url": "https://image.tmdb.org/t/p/original/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+   "url": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
    "caption": "复仇者联盟5 (2026)"
   },
   {
@@ -22,6 +22,11 @@
    "caption": "沙丘3 (2026)"
   },
   {
+   "id": "tmdb-tv-456",
+   "url": "https://image.tmdb.org/t/p/original/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+   "caption": "辛普森一家 (1989)"
+  },
+  {
    "id": "tmdb-movie-969681",
    "url": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
    "caption": "蜘蛛侠：崭新之日 (2026)"
@@ -30,6 +35,16 @@
    "id": "tmdb-movie-1457866",
    "url": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
    "caption": "克里夫·布斯的惊险再冒险 (2026)"
+  },
+  {
+   "id": "tmdb-movie-1562642",
+   "url": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+   "caption": "鬼影战士 (2026)"
+  },
+  {
+   "id": "tmdb-tv-124364",
+   "url": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+   "caption": "梦魇绝镇 (2022)"
   },
   {
    "id": "tmdb-movie-1145110",
@@ -42,24 +57,9 @@
    "caption": "塔尔萨之王 (2022)"
   },
   {
-   "id": "tmdb-tv-124364",
-   "url": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-   "caption": "梦魇绝镇 (2022)"
-  },
-  {
-   "id": "tmdb-movie-940009",
-   "url": "https://image.tmdb.org/t/p/original/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
-   "caption": "雷·古恩：黑暗星城 (2026)"
-  },
-  {
    "id": "tmdb-movie-1368337",
    "url": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
    "caption": "奥德赛 (2026)"
-  },
-  {
-   "id": "tmdb-movie-1562642",
-   "url": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-   "caption": "鬼影战士 (2026)"
   }
  ]
 }
