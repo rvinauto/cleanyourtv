@@ -22,13 +22,13 @@
    "caption": "沙丘3 (2026)"
   },
   {
-   "id": "tmdb-tv-82596",
-   "url": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
-   "caption": "艾米丽在巴黎 (2020)"
+   "id": "tmdb-movie-1300968",
+   "url": "https://image.tmdb.org/t/p/original/tiSGcP36GfjqEcyAO9nY4xJvlB1.jpg",
+   "caption": "饥饿游戏：收获日出 (2026)"
   },
   {
    "id": "tmdb-movie-969681",
-   "url": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+   "url": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
    "caption": "蜘蛛侠：崭新之日 (2026)"
   },
   {
@@ -37,9 +37,14 @@
    "caption": "克里夫·布斯的惊险再冒险 (2026)"
   },
   {
-   "id": "tmdb-movie-1300968",
-   "url": "https://image.tmdb.org/t/p/original/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
-   "caption": "饥饿游戏：收获日出 (2026)"
+   "id": "tmdb-tv-456",
+   "url": "https://image.tmdb.org/t/p/original/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+   "caption": "辛普森一家 (1989)"
+  },
+  {
+   "id": "tmdb-tv-82596",
+   "url": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+   "caption": "艾米丽在巴黎 (2020)"
   },
   {
    "id": "tmdb-movie-1145110",
@@ -52,14 +57,9 @@
    "caption": "鬼影战士 (2026)"
   },
   {
-   "id": "tmdb-tv-153312",
-   "url": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-   "caption": "塔尔萨之王 (2022)"
-  },
-  {
-   "id": "tmdb-movie-1567605",
-   "url": "https://image.tmdb.org/t/p/original/fdOVxyNNL95SuI8BGaN6vudEuYX.jpg",
-   "caption": "寒夜怪谈 (2026)"
+   "id": "tmdb-movie-1368337",
+   "url": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+   "caption": "奥德赛 (2026)"
   }
  ]
 }

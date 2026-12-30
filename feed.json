@@ -2,6 +2,11 @@
  "version": 1,
  "wallpapers": [
   {
+   "id": "20261229-36f4a5bc1d33cc5ddc7a6bba2836fcdf",
+   "url": "https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg",
+   "caption": "云端堡垒 — 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)"
+  },
+  {
    "id": "20261228-732465df5b6f0e0e82158af88e04a684",
    "url": "https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg",
    "caption": "初尝巧克力山 — 巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)"
@@ -70,11 +75,6 @@
    "id": "20261215-9823623037cf7cb3e880adcd22a761f8",
    "url": "https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg",
    "caption": "白雪与山辉 — 日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)"
-  },
-  {
-   "id": "20261214-548c00d4debf61fe2c84fddb4be0fdfa",
-   "url": "https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg",
-   "caption": "黑森林中的璀璨灯火 — 圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images)"
   }
  ]
 }
