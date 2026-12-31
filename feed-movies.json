@@ -14,7 +14,7 @@
   {
    "id": "tmdb-tv-224377",
    "url": "https://image.tmdb.org/t/p/original/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
-   "caption": "Harry Potter (2026)"
+   "caption": "哈利·波特 (2026)"
   },
   {
    "id": "tmdb-movie-1170608",
@@ -32,24 +32,14 @@
    "caption": "蜘蛛侠：崭新之日 (2026)"
   },
   {
-   "id": "tmdb-movie-1457866",
-   "url": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-   "caption": "克里夫·布斯的惊险再冒险 (2026)"
-  },
-  {
    "id": "tmdb-tv-456",
    "url": "https://image.tmdb.org/t/p/original/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
    "caption": "辛普森一家 (1989)"
   },
   {
-   "id": "tmdb-tv-82596",
-   "url": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
-   "caption": "艾米丽在巴黎 (2020)"
-  },
-  {
-   "id": "tmdb-movie-1145110",
-   "url": "https://image.tmdb.org/t/p/original/fpuW1P1myNIM4uRfyfgS8JEfLbi.jpg",
-   "caption": "国王 (2026)"
+   "id": "tmdb-movie-1457866",
+   "url": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+   "caption": "克里夫·布斯的惊险再冒险 (2026)"
   },
   {
    "id": "tmdb-movie-1562642",
@@ -57,9 +47,19 @@
    "caption": "鬼影战士 (2026)"
   },
   {
+   "id": "tmdb-tv-82596",
+   "url": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+   "caption": "艾米丽在巴黎 (2020)"
+  },
+  {
    "id": "tmdb-movie-1368337",
    "url": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
    "caption": "奥德赛 (2026)"
+  },
+  {
+   "id": "tmdb-tv-256726",
+   "url": "https://image.tmdb.org/t/p/original/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
+   "caption": "梦响年代 (2026)"
   }
  ]
 }
