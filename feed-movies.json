@@ -18,7 +18,7 @@
   },
   {
    "id": "tmdb-movie-1170608",
-   "url": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+   "url": "https://image.tmdb.org/t/p/original/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
    "caption": "沙丘3 (2026)"
   },
   {
@@ -32,9 +32,19 @@
    "caption": "蜘蛛侠：崭新之日 (2026)"
   },
   {
-   "id": "tmdb-tv-456",
-   "url": "https://image.tmdb.org/t/p/original/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
-   "caption": "辛普森一家 (1989)"
+   "id": "tmdb-tv-107113",
+   "url": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+   "caption": "大楼里只有谋杀 (2021)"
+  },
+  {
+   "id": "tmdb-movie-1260649",
+   "url": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+   "caption": "勇敢者游戏3：失控世界 (2026)"
+  },
+  {
+   "id": "tmdb-tv-124364",
+   "url": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+   "caption": "梦魇绝镇 (2022)"
   },
   {
    "id": "tmdb-movie-1457866",
@@ -47,19 +57,9 @@
    "caption": "鬼影战士 (2026)"
   },
   {
-   "id": "tmdb-tv-82596",
-   "url": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
-   "caption": "艾米丽在巴黎 (2020)"
-  },
-  {
    "id": "tmdb-movie-1368337",
    "url": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
    "caption": "奥德赛 (2026)"
-  },
-  {
-   "id": "tmdb-tv-256726",
-   "url": "https://image.tmdb.org/t/p/original/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
-   "caption": "梦响年代 (2026)"
   }
  ]
 }
