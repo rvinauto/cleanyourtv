@@ -2,6 +2,16 @@
  "version": 1,
  "wallpapers": [
   {
+   "id": "20270101-ba6e8b7807923f5f3262785708108435",
+   "url": "https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg",
+   "caption": "群峰挺立，湖光映照 — 倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)"
+  },
+  {
+   "id": "tmdb-movie-1003596",
+   "url": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "caption": "复仇者联盟5 (2026)"
+  },
+  {
    "id": "20261231-ebca7df1709ca07c440046988667f788",
    "url": "https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg",
    "caption": "新年小憩 — 在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)"
@@ -17,9 +27,9 @@
    "caption": "再见，2026！ — 跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)"
   },
   {
-   "id": "tmdb-movie-1003596",
-   "url": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-   "caption": "复仇者联盟5 (2026)"
+   "id": "tmdb-tv-224377",
+   "url": "https://image.tmdb.org/t/p/original/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+   "caption": "哈利·波特 (2026)"
   },
   {
    "id": "20261229-36f4a5bc1d33cc5ddc7a6bba2836fcdf",
@@ -27,9 +37,9 @@
    "caption": "云端堡垒 — 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)"
   },
   {
-   "id": "tmdb-tv-224377",
-   "url": "https://image.tmdb.org/t/p/original/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
-   "caption": "哈利·波特 (2026)"
+   "id": "tmdb-movie-1170608",
+   "url": "https://image.tmdb.org/t/p/original/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+   "caption": "沙丘3 (2026)"
   },
   {
    "id": "20261228-732465df5b6f0e0e82158af88e04a684",
@@ -37,9 +47,9 @@
    "caption": "初尝巧克力山 — 巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)"
   },
   {
-   "id": "tmdb-movie-1170608",
-   "url": "https://image.tmdb.org/t/p/original/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
-   "caption": "沙丘3 (2026)"
+   "id": "tmdb-movie-1300968",
+   "url": "https://image.tmdb.org/t/p/original/tiSGcP36GfjqEcyAO9nY4xJvlB1.jpg",
+   "caption": "饥饿游戏：收获日出 (2026)"
   },
   {
    "id": "20261227-400cd1f8fbc87b1d7af2f043e33d4b34",
@@ -47,9 +57,9 @@
    "caption": "砂岩上的雕刻 — 萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)"
   },
   {
-   "id": "tmdb-movie-1300968",
-   "url": "https://image.tmdb.org/t/p/original/tiSGcP36GfjqEcyAO9nY4xJvlB1.jpg",
-   "caption": "饥饿游戏：收获日出 (2026)"
+   "id": "tmdb-movie-969681",
+   "url": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+   "caption": "蜘蛛侠：崭新之日 (2026)"
   },
   {
    "id": "20261226-750585845c2b984c61cd1a35bfb68e08",
@@ -57,9 +67,9 @@
    "caption": "冰山诞生的地方 — 北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)"
   },
   {
-   "id": "tmdb-movie-969681",
-   "url": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-   "caption": "蜘蛛侠：崭新之日 (2026)"
+   "id": "tmdb-tv-124364",
+   "url": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+   "caption": "梦魇绝镇 (2022)"
   },
   {
    "id": "20261225-435b79599448bf3479881f52f8391671",
@@ -67,9 +77,9 @@
    "caption": "去户外透透气 — 峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)"
   },
   {
-   "id": "tmdb-tv-107113",
-   "url": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-   "caption": "大楼里只有谋杀 (2021)"
+   "id": "tmdb-tv-456",
+   "url": "https://image.tmdb.org/t/p/original/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+   "caption": "辛普森一家 (1989)"
   },
   {
    "id": "20261224-a36cc962e28a6a1cd00c9b8bfb87587d",
@@ -77,9 +87,9 @@
    "caption": "节日快乐！ — 冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)"
   },
   {
-   "id": "tmdb-movie-1260649",
-   "url": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-   "caption": "勇敢者游戏3：失控世界 (2026)"
+   "id": "tmdb-movie-1457866",
+   "url": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+   "caption": "克里夫·布斯的惊险再冒险 (2026)"
   },
   {
    "id": "20261223-95a18bf83ee9afde66e22ca0c2faee8b",
@@ -87,9 +97,9 @@
    "caption": "圣诞节前夜 — 圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)"
   },
   {
-   "id": "tmdb-tv-124364",
-   "url": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-   "caption": "梦魇绝镇 (2022)"
+   "id": "tmdb-movie-1368337",
+   "url": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+   "caption": "奥德赛 (2026)"
   },
   {
    "id": "20261222-002d168a2611083d37a3834c29ec3641",
@@ -97,9 +107,9 @@
    "caption": "披上璀璨灯饰 — 穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)"
   },
   {
-   "id": "tmdb-movie-1457866",
-   "url": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-   "caption": "克里夫·布斯的惊险再冒险 (2026)"
+   "id": "tmdb-movie-1562642",
+   "url": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+   "caption": "鬼影战士 (2026)"
   },
   {
    "id": "20261221-4eee9ee68676cb574e3896d17a9a52a3",
@@ -107,19 +117,14 @@
    "caption": "最长之夜的金色光芒 — 七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)"
   },
   {
-   "id": "tmdb-movie-1562642",
-   "url": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-   "caption": "鬼影战士 (2026)"
+   "id": "tmdb-movie-1248832",
+   "url": "https://image.tmdb.org/t/p/original/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
+   "caption": "挖掘者 (2026)"
   },
   {
    "id": "20261220-17c91d23d0025ec3fce90bd87ed71652",
    "url": "https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg",
    "caption": "班夫的美景 — 梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)"
-  },
-  {
-   "id": "tmdb-movie-1368337",
-   "url": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
-   "caption": "奥德赛 (2026)"
   },
   {
    "id": "20261219-dd12eb113fc1bffe604811614e7bb867",
@@ -130,11 +135,6 @@
    "id": "20261218-0b115d5cf7af13a724ac7610c7f15c9d",
    "url": "https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg",
    "caption": "黑白相映的冬天 — 两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)"
-  },
-  {
-   "id": "20261217-7b485e5e58425416e8b9985a9eebc0e4",
-   "url": "https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg",
-   "caption": "灵感闪耀的光芒 — 韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)"
   }
  ]
 }
